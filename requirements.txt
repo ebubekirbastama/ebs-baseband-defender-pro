@@ -1,0 +1,13 @@
+# EBS Baseband Defender Pro - Core Requirements
+# Execute: pip install -r requirements.txt
+
+# UI & Enhancement (Tkinter ile tam uyumlu dinamik tema bileşenleri için)
+ttkbootstrap>=1.10.1
+
+# Advanced Log Data Analysis & Forensic Handling
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Future GIS Baseband Mapping & Coordinates (Baz istasyonu konum haritalama altyapısı için)
+requests>=2.31.0
+folium>=0.16.0
